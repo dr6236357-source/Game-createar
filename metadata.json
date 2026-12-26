@@ -1,0 +1,6 @@
+{
+  "name": "Chai Tapri Dash",
+  "description": "Steer your auto-rickshaw through lively Indian street traffic, collect garma-garam samose and kulhad chai, and dash to the tapri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
